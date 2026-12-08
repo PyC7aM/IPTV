@@ -128,7 +128,7 @@ https://contact.gostreaming.tv/Con-11/index.m3u8
 
 
 #EXTINF:-1 tvg-id="cinema-ru" group-title="Movies", Cinema
-
+http://185.221.213.254/live/stream112.php?q=h0c5Eyuek0CppzJQmzPiyBmI9DfhNnGVuNxzdYNOfd-NZXVzxn-5nG-V_i8HN8fO3fJ0a6rjaFMMSIEav3gw14fXrizT2AAIrTNQwq4dgoM
 
 #EXTINF:-1 tvg-id="cineman" group-title="Movies", CineMan
 
@@ -346,10 +346,10 @@ https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8
 
 
 #EXTINF:-1 tvg-id="fox" group-title="Movies", FX
-
+https://bl.rutube.ru/livestream/bcf8e82a331067e567f765d65ed52b21/index.m3u8?s=HWANEzZmO-O7k3FsF5_sxA&e=2092523776&scheme=https
 
 #EXTINF:-1 tvg-id="foxlife" group-title="Movies", FX Life
-
+https://bl.rutube.ru/livestream/f27b804a6f805cb66ff83d4930bd17ff/index.m3u8?s=WIAXpvLvDKtWA_LSLZMD7g&e=2092523776&scheme=https
 
 # G
 
@@ -394,7 +394,7 @@ https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8
 # I
 
 #EXTINF:-1 tvg-id="id-xtra-eu" group-title="", ID Xtra EU
-
+https://bl.rutube.ru/livestream/a91d58870b9a0d23b2309d020ac4b354/index.m3u8?s=qDcBjrH2zouJZcu_VcW44w&e=2092523774&scheme=https
 
 # J
 
@@ -466,10 +466,10 @@ https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
 # N
 
 #EXTINF:-1 tvg-id="nat-geo-wild" group-title="", Nat Geo Wild
-
+https://bl.rutube.ru/livestream/c11af26c0ab831ce6c37a4888056479b/index.m3u8?s=oeKfcvXqqq8aSchiBzna0Q&e=2092523774&scheme=https
 
 #EXTINF:-1 tvg-id="national-geographic" group-title="", National Geographic
-
+https://bl.rutube.ru/livestream/2619fc295c16585ef018041d88f14db0/index.m3u8?s=vEvRdUGCyGio86iUY9jb0w&e=2092523774&scheme=https
 
 #EXTINF:-1 tvg-id="nick-jr" group-title="Kids", Nick Jr
 
@@ -1348,7 +1348,7 @@ https://streaming.thestream.cyou/live/38.m3u8
 
 
 #EXTINF:-1 tvg-id="tayna" group-title="", Тайна
-
+https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=AhPpwYxv_hyFqClsrN1K5Q&e=2092523775&scheme=https
 
 #EXTINF:-1 tvg-id="tvoyo-tv-hd" group-title="Entertainment", Твоё ТВ HD
 http://tvoetv.space:8080/tvoetv/index.m3u8
