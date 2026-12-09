@@ -2,10 +2,10 @@
 
 # Nos
 
-#EXTINF:-1 tvg-id="10kanal-novokuzneck" group-title="Regional", 10 канал Новокузнецк
+#EXTINF:-1 tvg-id="10kanal-novokuzneck" group-title="Regional", Десятка (Новокузнецк)
 https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?s=eqlTXebDP9wSWTZgre6BwQ&e=2072611029&scheme=https
 
-#EXTINF:-1 tvg-id="12-omsk" group-title="Regional", 12 канал Омск
+#EXTINF:-1 tvg-id="12-omsk" group-title="Regional", 12 канал (Омск)
 http://12channel.bonus-tv.ru/cdn/12channel/playlist_hdhigh.m3u8
 
 #EXTINF:-1 tvg-id="1hd" group-title="Music", 1HD
@@ -128,7 +128,7 @@ https://contact.gostreaming.tv/Con-11/index.m3u8
 
 
 #EXTINF:-1 tvg-id="cinema-ru" group-title="Movies", Cinema
-http://185.221.213.254/live/stream112.php?q=h0c5Eyuek0CppzJQmzPiyBmI9DfhNnGVuNxzdYNOfd-NZXVzxn-5nG-V_i8HN8fO3fJ0a6rjaFMMSIEav3gw14fXrizT2AAIrTNQwq4dgoM
+
 
 #EXTINF:-1 tvg-id="cineman" group-title="Movies", CineMan
 
@@ -212,7 +212,7 @@ http://185.221.213.254/live/stream112.php?q=h0c5Eyuek0CppzJQmzPiyBmI9DfhNnGVuNxz
 #EXTINF:-1 tvg-id="deutsche-welle-eu" group-title="News", Deutsche Welle Europe
 http://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream05/streamPlaylist.m3u8
 
-#EXTINF:-1 tvg-id="deutsche-welle-ru" group-title="News", Deutsche Welle Russia
+#EXTINF:-1 tvg-id="deutsche-welle-ru" group-title="News", Deutsche Welle [RU]
 https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8
 
 #EXTINF:-1 tvg-id="discovery-channel" group-title="", Discovery Channel
