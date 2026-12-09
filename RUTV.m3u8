@@ -857,7 +857,7 @@ http://hls-eniseytv.cdnvideo.ru/eniseytv/stream1/playlist.m3u8
 # З
 
 #EXTINF:-1 tvg-id="zagorodny-int" group-title="", Загородный International
-
+https://bl.rutube.ru/livestream/406973c72e9d0449feef05ef7811ad01/index.m3u8?s=R0DoQ6LldbkbxdelcKQGkQ&e=2092523775&scheme=https
 
 #EXTINF:-1 tvg-id="zagorodnaya-zhizn" group-title="", Загородная жизнь
 
@@ -990,7 +990,7 @@ http://hls127.freeott.top:8080/Lubimoe_Kino/video.m3u8
 
 
 #EXTINF:-1 tvg-id="match-tv" group-title="Sport", Матч!
-
+https://edge03p.mediavitrina.ru/hls-livef6/matchtv/index.m3u8?token=v2.WfDbR9OSvJSVUTDZTMUJKdWbOGZRoXJhOnvf6ZiUkcE.me_itabwY7VMUhpzp5aVQVFzjCIbYMbDlx5BkDdEwSk.1797356289.f29f49adc09384c9c7eaf7368c59d89d
 
 #EXTINF:-1 tvg-id="match-arena" group-title="Sport", Матч! Арена
 
@@ -999,16 +999,16 @@ http://hls127.freeott.top:8080/Lubimoe_Kino/video.m3u8
 
 
 #EXTINF:-1 tvg-id="match-igra" group-title="Sport", Матч! Игра
-
+http://185.46.16.239:8000/Match_Igra
 
 #EXTINF:-1 tvg-id="match-planeta" group-title="Sport", Матч! Планета
-https://fs.uplink.kz/match_planeta/mono.m3u8?token=onlinetv
+
 
 #EXTINF:-1 tvg-id="match-premier" group-title="Sport", Матч! Премьер HD
-
+http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
 
 #EXTINF:-1 tvg-id="match-nash-sport" group-title="Sport", Матч! СТРАНА
-
+http://185.46.16.239:8000/Match_Nash_Sport
 
 #EXTINF:-1 tvg-id="match-football1" group-title="Sport", Матч! Футбол 1
 
@@ -1022,7 +1022,7 @@ https://fs.uplink.kz/match_planeta/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="millet" group-title="", Миллет
 https://live1.1tvcrimea.ru/milletlive.m3u8
 
-#EXTINF:-1 tvg-id="mir" group-title="", Мир
+#EXTINF:-1 tvg-id="mir-pl7" group-title="", Мир (+7)
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
 
 #EXTINF:-1 tvg-id="mir-24" group-title="", Мир 24
@@ -1138,7 +1138,7 @@ http://hls127.freeott.top:8080/Nashe_Novoe_Kino_HD/video.m3u8
 
 
 #EXTINF:-1 tvg-id="otr" group-title="", ОТР
-
+https://edge03p.mediavitrina.ru/hls-livef5/otr_0/index.m3u8?token=v2.acEIGNl5TiFz2Nx8byt4C78JzgKquyvI4CcgvhFFuoU.yzJAtnhcQENqZ2uc5KMITNt4QeoTyRY5VPuUofG7YVY.1797356290.439d86923b4eb2a9809318a2227aaff6
 
 #EXTINF:-1 tvg-id="otkryty-mir" group-title="", Открытый мир
 
@@ -1203,10 +1203,12 @@ https://streaming.thestream.cyou/live/43.m3u8
 http://origin5.mediacdn.ru/live/prodvizhenie_new/index.m3u8
 
 #EXTINF:-1 tvg-id="piatnica" group-title="Entertainment", Пятница
-
+https://edge06r.mediavitrina.ru/hls-livef8/friday/index.m3u8?token=v2.hf1kcJWr-_6PFo2iCJLq7ySgmSnjn5tszUqSuamy3Ok.qvm9oXeQsX2GjWZKlLyfij2MZmgN3y04O4EX5FEI7sI.1797356291.fb4496f3ed116e9e76ccd3d9218c56e7
 
 #EXTINF:-1 tvg-id="piatnica-int" group-title="Entertainment", Пятница International
 
+#EXTINF:-1 tvg-id="5kanal-ru" group-title="Movies", Пятый
+https://edge02d.mediavitrina.ru/hls-livef7/5tv/index.m3u8?token=v2.55ri2G5y01ZSH4iBNgMWEYlJjPlYEuforklovVxtDeg.TeS8ecbME1oyC9v5lNlOndv40XDVsGTTbR3Ur-IahbQ.1797356290.73ada8ec0d21401c9a12063e5b355266
 
 #EXTINF:-1 tvg-id="piaty-int" group-title="Movies", Пятый Int
 https://cdn4.skygo.mn/live/disk1/Channel_5/HLSv3-FTA/Channel_5.m3u8
@@ -1220,7 +1222,7 @@ https://cdn4.skygo.mn/live/disk1/Channel_5/HLSv3-FTA/Channel_5.m3u8
 
 
 #EXTINF:-1 tvg-id="rentv" group-title="General", Рен ТВ
-
+https://edge01p.mediavitrina.ru/hls-livef6/ren-tv/index.m3u8?token=v2.3KsZqTtLvGCtXV2Jec0u5qv9c_grgE2LC1FGtA58I4M.wHqremC7ztPJsIT12yKF94zKuXSbX5zeZAHR_4JOOzc.1797356290.0ffd97bee8ced2f504b659e78fc2e9e6
 
 #EXTINF:-1 tvg-id="rentv-int" group-title="General", Рен ТВ International
 
@@ -1238,10 +1240,10 @@ https://cdn4.skygo.mn/live/disk1/Channel_5/HLSv3-FTA/Channel_5.m3u8
 https://stream.smotrim.ru/hls2/russia_hd/playlist_6.m3u8
 
 #EXTINF:-1 tvg-id="rossia-24" group-title="News", Россия 24
-http://77.232.131.211/Rossiya24/index.m3u8
+https://live.smotrim.ru/vgtrk/0/russia24-hd/1080p.m3u8
 
 #EXTINF:-1 tvg-id="kultura" group-title="Entertainment", Россия К
-
+https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
 
 #EXTINF:-1 tvg-id="rostov-papa" group-title="Regional", Ростов-папа
 
@@ -1270,7 +1272,7 @@ http://vod.tuva.ru/rusroman/index.m3u8
 # С
 
 #EXTINF:-1 tvg-id="sts" group-title="Entertainment", СТС
-
+https://edge01p.mediavitrina.ru/hls-livef6/ctc/index.m3u8?token=v2.H6F6dfrUbJA73T4NRT4dGge7utKuaZjGwDtShftfG3s.630BNaPSr7ZoH8WP_Kur-pBkuOMFrBO4ydPnqPCVcp8.1797356291.dabfc34db23cb233ce67401fce65c98b
 
 #EXTINF:-1 tvg-id="sts-pl4" group-title="Entertainment", СТС (+4)
 https://streaming.thestream.cyou/live/296.m3u8
@@ -1323,8 +1325,7 @@ http://live.stranafm.cdnvideo.ru/stranafm/stranafm_hd.sdp/playlist.m3u8
 http://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221_2.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="tv3-ru" group-title="Entertainment", ТВ3 
-
-
+https://edge08d.mediavitrina.ru/hls-livef8/tv3/index.m3u8?token=v2.X_FqZrfiReLCZVm_oSp86G5i-BpBMLTZ-ilJaL4ZWFE.q8sn88MJGzqeBJY2KAfF08DEIBJDxuQ4VR6NeX1mSAk.1797356291.955150c2d0d54192604592257d24b39f
 
 #EXTINF:-1 tvg-id="tv3-by" group-title="Entertainment", ТВ3 Беларусь
 
@@ -1333,7 +1334,7 @@ http://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221_2.smil/playlist.m3u8
 
 
 #EXTINF:-1 tvg-id="tnt" group-title="Entertainment", ТНТ
-
+https://edge06r.mediavitrina.ru/hls-livef7/tnt/index.m3u8?token=v2.m8t_JF3s00rM8-bqaGmLDe3SeHOucQ_llU3GT3DPcIo.gsBoa1CY3tRYh-4l028vOMMERpQ6J80RYc3ze8At4mA.1797356292.490e38ad94b9f56cce3bf1dad1c89a0c
 
 #EXTINF:-1 tvg-id="tnt-int-cis" group-title="Entertainment", ТНТ-International
 https://streaming.thestream.cyou/live/38.m3u8
@@ -1342,7 +1343,7 @@ https://streaming.thestream.cyou/live/38.m3u8
 
 
 #EXTINF:-1 tvg-id="tnt4" group-title="Entertainment", ТНТ4
-
+https://bl.rutube.ru/livestream/c801a7087e29a097192d74c270fbc6c1/index.m3u8?s=hLflgCB1zGMud_8tLCmRNw&e=2092523768&scheme=https
 
 #EXTINF:-1 tvg-id="tnt4-international" group-title="Entertainment", ТНТ4 International
 
