@@ -551,7 +551,7 @@ https://songtv.hls.iptvdc.com/web-russia/playlist.m3u8
 
 
 #EXTINF:-1 tvg-id="start-world" group-title="Movies", Start World
-
+http://185.221.213.254/live/stream112.php?q=h0c5Eyuek0CppzJQmzPiyBmI9DfhNnGVuNxzdYNOfd-NZXVzxn-5nG-V_i8HN8fOUAuNu19VUAhyx2NIR6Idzjxri0tOO1HEvipOIylKswA
 
 #EXTINF:-1 tvg-id="no_epg_music" group-title="Music", Stingray Alternative HD
 
@@ -662,6 +662,9 @@ http://178.134.1.158:8081/TVXXI/index.m3u8
 
 #EXTINF:-1 tvg-id="epik-drama" group-title="Movies", Viasat Epic Drama
 http://195.189.60.253/118/index.m3u8
+
+#EXTINF:-1 tvg-id="tv1000-worldkino" group-title="Movies", Viasat Kino World
+http://185.221.213.254/live/stream112.php?q=h0c5Eyuek0CppzJQmzPiyBmI9DfhNnGVuNxzdYNOfd80OsapFPaD3ZXfEOTb3uPp8_g5MlD65IQhBvtQq5p0cbSu4SnaEXkXbbxtOAO_sWw
 
 #EXTINF:-1 tvg-id="vip-comedy-cee" group-title="Movies", ViP Comedy CEE
 
@@ -1293,7 +1296,7 @@ https://streaming.thestream.cyou/live/296.m3u8
 
 
 #EXTINF:-1 tvg-id="smaylik-tv" group-title="Kids", Смайлик ТВ
-
+https://5d23269b3ec0c.streamlock.net/WEB_Smilik/ngrp:Smilik.stream-adaptive/playlist.m3u8
 
 #EXTINF:-1 tvg-id="solnce" group-title="Kids", Солнце
 https://tv.mediacdn.ru/live/solntse/playlist_3000k.m3u8
