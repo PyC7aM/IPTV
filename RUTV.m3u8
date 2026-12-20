@@ -242,7 +242,7 @@ https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8
 
 
 #EXTINF:-1 tvg-id="euronews" group-title="News", EuroNews
-
+https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8
 
 #EXTINF:-1 tvg-id="eurosport1" group-title="Sport", Eurosport 1
 
