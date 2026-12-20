@@ -805,7 +805,7 @@ https://v2.catcast.tv/content/38720/index.m3u8
 
 
 #EXTINF:-1 tvg-id="dikiy" group-title="", Дикий
-http://hls127.freeott.top:8080/Dikiy/video.m3u8
+
 
 #EXTINF:-1 tvg-id="dozhd" group-title="News", Дождь
 https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8
@@ -947,7 +947,7 @@ https://vod.tuva.ru/kinotv/index.m3u8
 
 
 #EXTINF:-1 tvg-id="kinoseria" group-title="Movies", Киносерия
-http://hls127.freeott.top:8080/Kinoseriya_HD/video.m3u8
+
 
 #EXTINF:-1 tvg-id="kinosat" group-title="", Киносат
 
@@ -976,7 +976,7 @@ http://hls127.freeott.top:8080/Kinoseriya_HD/video.m3u8
 
 
 #EXTINF:-1 tvg-id="lubimoe-kino" group-title="Movies", Любимое кино
-http://hls127.freeott.top:8080/Lubimoe_Kino/video.m3u8
+
 
 #EXTINF:-1 tvg-id="la-minor" group-title="Music", Ля-минор
 
@@ -1112,7 +1112,7 @@ https://live-ntm13.cdnvideo.ru/ntm13/smil:ntm13.smil/playlist.m3u8
 
 
 #EXTINF:-1 tvg-id="nashe-novoe-kino" group-title="Movies", Наше новое кино
-http://hls127.freeott.top:8080/Nashe_Novoe_Kino_HD/video.m3u8
+
 
 #EXTINF:-1 tvg-id="no_epg_music" group-title="Music", Новое радио
 
