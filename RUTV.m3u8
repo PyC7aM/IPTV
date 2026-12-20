@@ -745,6 +745,7 @@ http://178.134.1.158:8081/red/index.m3u8
 
 
 #EXTINF:-1 tvg-id="avto24" group-title="", Авто24
+https://flussonic.mkpnet.ru/tv-a5fa84789fc4add5/video.m3u8
 
 #EXTINF:-1 tvg-id="aist" group-title="", Аист ТВ
 http://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8
