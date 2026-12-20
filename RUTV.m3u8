@@ -938,7 +938,7 @@ https://vod.tuva.ru/kinotv/index.m3u8
 
 
 #EXTINF:-1 tvg-id="kinopremiera-hd" group-title="Movies", Кинопремьера
-http://5.188.159.128:8070/KINOPREMIERA/index.m3u8
+
 
 #EXTINF:-1 tvg-id="kinosvidanie" group-title="Movies", Киносвидание
 
@@ -1375,7 +1375,7 @@ http://live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8
 # У
 
 #EXTINF:-1 tvg-id="ufc" group-title="Sport", Удар
-http://5.188.159.128:8070/udar/index.m3u8
+
 
 #EXTINF:-1 tvg-id="no_epg_cinema" group-title="Movies", Ужас
 
