@@ -993,7 +993,7 @@ http://hls127.freeott.top:8080/Lubimoe_Kino/video.m3u8
 
 
 #EXTINF:-1 tvg-id="match-tv" group-title="Sport", Матч!
-https://edge03p.mediavitrina.ru/hls-livef6/matchtv/index.m3u8?token=v2.WfDbR9OSvJSVUTDZTMUJKdWbOGZRoXJhOnvf6ZiUkcE.me_itabwY7VMUhpzp5aVQVFzjCIbYMbDlx5BkDdEwSk.1797356289.f29f49adc09384c9c7eaf7368c59d89d
+https://bl.rutube.ru/livestream/11bbbec75a2ceb8cf446ad16813c6eec/index.m3u8?s=PcjbkgzSvU1di3dLLdw45Q&e=2096976208
 
 #EXTINF:-1 tvg-id="match-arena" group-title="Sport", Матч! Арена
 
@@ -1170,7 +1170,7 @@ http://rtmp.one.by:2200
 
 
 #EXTINF:-1 tvg-id="pervy" group-title="General", Первый канал
-
+https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=84p6o5De6P9YnBmxeJYtzA&e=2097153895
 
 #EXTINF:-1 tvg-id="eureka-hd" group-title="", Первый космический
 
@@ -1206,7 +1206,7 @@ https://streaming.thestream.cyou/live/43.m3u8
 http://origin5.mediacdn.ru/live/prodvizhenie_new/index.m3u8
 
 #EXTINF:-1 tvg-id="piatnica" group-title="Entertainment", Пятница
-https://edge06r.mediavitrina.ru/hls-livef8/friday/index.m3u8?token=v2.hf1kcJWr-_6PFo2iCJLq7ySgmSnjn5tszUqSuamy3Ok.qvm9oXeQsX2GjWZKlLyfij2MZmgN3y04O4EX5FEI7sI.1797356291.fb4496f3ed116e9e76ccd3d9218c56e7
+https://bl.rutube.ru/livestream/9f87a9a0cecbe773be6fddcbd93585ac/index.m3u8?s=tc88PJWoEwxaJn_Iy8xXNA&e=2097153900
 
 #EXTINF:-1 tvg-id="piatnica-int" group-title="Entertainment", Пятница International
 
@@ -1287,7 +1287,7 @@ https://streaming.thestream.cyou/live/296.m3u8
 
 
 #EXTINF:-1 tvg-id="sts-love" group-title="Entertainment", СТС Love
-
+https://bl.rutube.ru/livestream/32dc45cf878497abe1c9695e228f039b/index.m3u8?s=29aA4KNn1aV6d_vJSvKt7Q&e=2097153902
 
 #EXTINF:-1 tvg-id="sarafan" group-title="Entertainment", Сарафан
 
@@ -1314,7 +1314,7 @@ http://live.stranafm.cdnvideo.ru/stranafm/stranafm_hd.sdp/playlist.m3u8
 
 
 #EXTINF:-1 tvg-id="super" group-title="Entertainment", Супер
-
+https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?e=2066519758&s=dmUf6BUQzDBTwtQOseAfog
 
 # Т
 
@@ -1328,7 +1328,7 @@ http://live.stranafm.cdnvideo.ru/stranafm/stranafm_hd.sdp/playlist.m3u8
 http://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221_2.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="tv3-ru" group-title="Entertainment", ТВ3 
-https://edge08d.mediavitrina.ru/hls-livef8/tv3/index.m3u8?token=v2.X_FqZrfiReLCZVm_oSp86G5i-BpBMLTZ-ilJaL4ZWFE.q8sn88MJGzqeBJY2KAfF08DEIBJDxuQ4VR6NeX1mSAk.1797356291.955150c2d0d54192604592257d24b39f
+https://bl.rutube.ru/livestream/7bf12d9c050f9a7ef3728db5730432ae/index.m3u8?s=bPnzJEabhdmbVSSFAqTxtQ&e=2097153903
 
 #EXTINF:-1 tvg-id="tv3-by" group-title="Entertainment", ТВ3 Беларусь
 
@@ -1337,7 +1337,7 @@ https://edge08d.mediavitrina.ru/hls-livef8/tv3/index.m3u8?token=v2.X_FqZrfiReLCZ
 
 
 #EXTINF:-1 tvg-id="tnt" group-title="Entertainment", ТНТ
-https://edge06r.mediavitrina.ru/hls-livef7/tnt/index.m3u8?token=v2.m8t_JF3s00rM8-bqaGmLDe3SeHOucQ_llU3GT3DPcIo.gsBoa1CY3tRYh-4l028vOMMERpQ6J80RYc3ze8At4mA.1797356292.490e38ad94b9f56cce3bf1dad1c89a0c
+https://bl.rutube.ru/livestream/546602986e6a424d74d594876ddb3f04/index.m3u8?s=K-z3nz49R1oGQ-5yPSd8pg&e=2082157024
 
 #EXTINF:-1 tvg-id="tnt-int-cis" group-title="Entertainment", ТНТ-International
 https://streaming.thestream.cyou/live/38.m3u8
