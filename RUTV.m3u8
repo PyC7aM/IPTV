@@ -664,7 +664,7 @@ http://178.134.1.158:8081/TVXXI/index.m3u8
 http://195.189.60.253/118/index.m3u8
 
 #EXTINF:-1 tvg-id="tv1000-worldkino" group-title="Movies", Viasat Kino World
-http://185.221.213.254/live/stream112.php?q=h0c5Eyuek0CppzJQmzPiyBmI9DfhNnGVuNxzdYNOfd80OsapFPaD3ZXfEOTb3uPp8_g5MlD65IQhBvtQq5p0cbSu4SnaEXkXbbxtOAO_sWw
+
 
 #EXTINF:-1 tvg-id="vip-comedy-cee" group-title="Movies", ViP Comedy CEE
 
@@ -676,46 +676,46 @@ http://185.221.213.254/live/stream112.php?q=h0c5Eyuek0CppzJQmzPiyBmI9DfhNnGVuNxz
 
 
 #EXTINF:-1 tvg-id="viasat-explore" group-title="", viju Explore
-http://46.53.200.153:7777/play/a01i/index.m3u8
+
 
 #EXTINF:-1 tvg-id="viasat-history" group-title="", viju History
-http://46.53.200.153:7777/play/a01j/index.m3u8
+http://flussonic.mkpnet.ru/tv-687ba838ca927b9a/video.m3u8
 
 #EXTINF:-1 tvg-id="viasat-nature" group-title="Nature", viju Nature
-http://46.53.200.153:7777/play/a01k/index.m3u8
+https://flussonic.mkpnet.ru/tv-7a85ea25208f5bf7/video.m3u8
 
 #EXTINF:-1 tvg-id="tv1000" group-title="Movies", viju TV1000
-http://46.53.200.153:7777/play/TV_1000/index.m3u8
+https://flussonic.mkpnet.ru/tv-aab84159a39fbe84/video.m3u8
 
 #EXTINF:-1 tvg-id="tv1000-action" group-title="Movies", viju TV1000 Action
-http://46.53.200.153:7777/play/a01h/index.m3u8
+https://flussonic.mkpnet.ru/tv-0991ea2ac6292de8/video.m3u8
 
 #EXTINF:-1 tvg-id="tv1000-russkoe-kino" group-title="Movies", viju TV1000 Русское
-http://46.53.200.153:7777/play/a01g/index.m3u8
+https://flussonic.mkpnet.ru/tv-7510472b0133abb2/video.m3u8
 
 #EXTINF:-1 tvg-id="viju-tv1000-novella" group-title="Movies", viju TV1000 Новелла
-http://46.53.200.153:7777/play/VIJU_TV_1000_novella/index.m3u8
+
 
 #EXTINF:-1 tvg-id="viju-tv1000-romantica" group-title="Movies", viju TV1000 romantica
-http://46.53.200.153:7777/play/Viju_Drama/index.m3u8
+
 
 #EXTINF:-1 tvg-id="vip-comedy" group-title="Movies", viju+ Comedy
-http://46.53.200.153:7777/play/Viju_Comedy_HD/index.m3u8
+
 
 #EXTINF:-1 tvg-id="vip-megahit" group-title="Movies", viju+ Megahit
-http://46.53.200.153:7777/play/Viju_Megahit_HD/index.m3u8
+
 
 #EXTINF:-1 tvg-id="viasat-nature-history-hd" group-title="Nature", viju+ Planet
 
 
 #EXTINF:-1 tvg-id="vip-premiere" group-title="Movies", viju+ Premiere
-http://46.53.200.153:7777/play/Viju_Premiere/index.m3u8
+
 
 #EXTINF:-1 tvg-id="vip-serial" group-title="Movies", viju+ Serial
-http://46.53.200.153:7777/play/Viju_Serial_HD/index.m3u8
+
 
 #EXTINF:-1 tvg-id="viasat-sport" group-title="Sport", viju+ Sport
-http://46.53.200.153:7777/play/a01l/index.m3u8
+
 
 #EXTINF:-1 tvg-id="viva-rus" group-title="Music", VIVA Russia
 https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8
