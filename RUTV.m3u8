@@ -815,7 +815,7 @@ https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8
 
 
 #EXTINF:-1 tvg-id="domkino" group-title="Movies", Дом кино
-
+https://streaming.thestream.cyou/live/44.m3u8
 
 #EXTINF:-1 tvg-id="domkino-premium" group-title="", Дом кино премиум HD
 
@@ -1039,7 +1039,7 @@ http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
 
 
 #EXTINF:-1 tvg-id="mosfilm" group-title="Movies", Мосфильм. Золотая коллекция
-
+http://185.121.1.163:8083/Mosfilm/index.m3u8
 
 #EXTINF:-1 tvg-id="motorsportv-tv" group-title="Sport", Моторспорт ТВ
 
