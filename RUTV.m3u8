@@ -78,7 +78,7 @@ http://85.117.61.84/amedia2/index.m3u8
 
 
 #EXTINF:-1 tvg-id="bollywood-hd" group-title="Movies", Bollywood
-
+http://185.121.1.163:8083/Bollywood/index.m3u8
 
 #EXTINF:-1 tvg-id="bolt-ru" group-title="", Bolt
 
@@ -172,7 +172,7 @@ http://85.117.61.84/amedia2/index.m3u8
 
 
 #EXTINF:-1 tvg-id="cineman-pes" group-title="Movies", CineMan ПёС
-
+https://cdn-dvr.ntv.ru/Pes/tracks-v1a1/rewind-240.ts.m3u8
 
 #EXTINF:-1 tvg-id="cineman-rukino" group-title="Movies", CineMan РуКино
 
@@ -184,7 +184,7 @@ http://85.117.61.84/amedia2/index.m3u8
 
 
 #EXTINF:-1 tvg-id="cineman-skorpom" group-title="Movies", CineMan Скорая помощь
-
+https://cdn-dvr.ntv.ru/Skoraja_pomosh/tracks-v1a1/rewind-240.ts.m3u8
 
 #EXTINF:-1 tvg-id="cineman-uzhasy" group-title="Movies", CineMan Ужасы
 
@@ -778,7 +778,7 @@ http://serv25.vintera.tv:8081/test/aris/playlist.m3u8
 
 
 #EXTINF:-1 tvg-id="no_epg_cinema" group-title="Movies", ВИДЕО КАССЕТА
-
+https://kinowalk.hopto.org/vhs90e_live
 
 # Г
 
@@ -945,7 +945,7 @@ https://vod.tuva.ru/kinotv/index.m3u8
 
 
 #EXTINF:-1 tvg-id="kinosemiya" group-title="Movies", Киносемья
-
+http://185.121.1.163:8083/Kinosemya/index.m3u8
 
 #EXTINF:-1 tvg-id="kinoseria" group-title="Movies", Киносерия
 
@@ -1051,7 +1051,7 @@ http://185.121.1.163:8083/Mosfilm/index.m3u8
 http://195.26.83.96:7007/play/11/index.m3u8
 
 #EXTINF:-1 tvg-id="muzhskoe-kino" group-title="Movies", Мужское кино
-
+http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
 
 #EXTINF:-1 tvg-id="muztv" group-title="Music", Муз-ТВ
 
