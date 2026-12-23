@@ -525,10 +525,10 @@ https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
 
 
 #EXTINF:-1 tvg-id="rtvi" group-title="", RTVi
-
+https://shift03.isp.bg/RTVi/index.m3u8
 
 #EXTINF:-1 tvg-id="rutv" group-title="Music", RU.TV
-
+https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https
 
 #EXTINF:-1 tvg-id="russian-musicbox" group-title="Music", Russian MusicBox
 
